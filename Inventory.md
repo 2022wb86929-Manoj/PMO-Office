@@ -3,3 +3,4 @@
 Laptop
 Mouse
 Keyboard
+Monitor
