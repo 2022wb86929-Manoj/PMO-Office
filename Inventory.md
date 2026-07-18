@@ -1,0 +1,5 @@
+# Inventory
+
+Laptop
+Mouse
+Keyboard
